@@ -16,7 +16,7 @@ authors = [{name = "Moustapha Cheikh", email = "devcheikh@gmail.com"}]
 requires-python = ">=3.13"
 dependencies = [
     "pydantic-ai>=1.0.1",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "rich>=14.1.0",
 ]
 
